@@ -1,0 +1,11 @@
+---
+# Ignore macOS system files
+*.DS_Store
+.DS_Store
+
+# Ignore everything inside the Data directory
+Data/
+
+# Ignore everything inside the pycache directory
+__pycache__/
+---
